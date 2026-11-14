@@ -1,0 +1,143 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f4f6;
+    color: #172033;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #172033;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 28px;
+}
+
+header p {
+    margin: 0;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 28px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input,
+select {
+    border: 1px solid #68758a;
+    background-color: #ffffff;
+    color: #172033;
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+button {
+    margin-top: 16px;
+    background-color: #172033;
+    color: #ffffff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #334155;
+}
+
+#mensagem {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+#mensagem:empty {
+    display: none;
+}
+
+#lista-agendamentos {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#lista-agendamentos li {
+    padding: 14px;
+    margin-bottom: 10px;
+    background-color: #f3f4f6;
+    border-left: 4px solid #172033;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header {
+        padding: 24px 16px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 20px 16px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
