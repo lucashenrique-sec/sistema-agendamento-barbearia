@@ -6,7 +6,7 @@ const app = express();
 
 const agendamentosRotas = require('./rotas/agendamentosRotas');
 
-const porta = 3000;
+const porta = process.env.PORT || 3000;
 
 app.use(express.json());
 
@@ -18,7 +18,7 @@ app.use(agendamentosRotas);
 
 // Inicia o servidor apenas quando executado diretamente
 if (require.main === module) {
-    app.listen(porta, () => {
+    app.listen(porta, '0.0.0.0', () => {
         console.log('Servidor rodando na porta ' + porta);
     });
 }
