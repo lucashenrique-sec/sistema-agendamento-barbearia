@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Agendamento Online - Barbearia</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Barbearia - Agendamento Online</h1>
+            <p>Escolha seu serviço e reserve seu horário.</p>
+        </header>
+
+        <section aria-labelledby="titulo-agendamento">
+            <h2 id="titulo-agendamento">Novo agendamento</h2>
+
+            <form id="formulario-agendamento">
+                <label for="cliente">Nome do cliente</label>
+                <input
+                    type="text"
+                    id="cliente"
+                    name="cliente"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="servico">Serviço</label>
+                <select id="servico" name="servico" required>
+                    <option value="">Selecione um serviço</option>
+                    <option value="Cabelo">Cabelo</option>
+                    <option value="Barba">Barba</option>
+                    <option value="Cabelo e barba">Cabelo e barba</option>
+                </select>
+
+                <label for="data">Data</label>
+                <input
+                    type="date"
+                    id="data"
+                    name="data"
+                    required
+                >
+
+                <label for="horario">Horário</label>
+                <input
+                    type="time"
+                    id="horario"
+                    name="horario"
+                    required
+                >
+
+                <button type="submit">
+                    Confirmar agendamento
+                </button>
+            </form>
+
+            <p id="mensagem" role="status" aria-live="polite"></p>
+        </section>
+
+        <section aria-labelledby="titulo-lista">
+            <h2 id="titulo-lista">Agendamentos realizados</h2>
+            <ul id="lista-agendamentos"></ul>
+        </section>
+    </main>
+
+</body>
+</html>
